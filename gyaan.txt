@@ -1,0 +1,6 @@
+http://127.0.0.1:5000/
+
+
+Artificial Intelligence (AI) is one of the most important technologies in the modern world. It allows machines to learn from data and perform tasks that usually require human intelligence. AI is widely used in healthcare for disease diagnosis, in banking for fraud detection, and in transportation for self-driving cars. With continuous advancements, AI is expected to transform industries and improve efficiency in various sectors.
+
+Natural Language Processing (NLP) is a branch of artificial intelligence that focuses on the interaction between computers and human language. It enables machines to understand, interpret, and generate human language in a valuable way. Applications of NLP include chatbots, language translation, sentiment analysis, and speech recognition. With the help of machine learning and deep learning techniques, NLP systems are becoming more accurate and efficient, making them useful in real-world applications.
